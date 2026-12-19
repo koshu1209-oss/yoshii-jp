@@ -170,6 +170,7 @@ p { margin: 0; }
 .promo-card h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.4rem, 4.5vw, 2rem); margin: 0; }
 .promo-card p { margin: 0; color: rgba(255,255,255,.85); font-size: .95rem; }
 .promo-card video { width: 100%; max-width: 760px; height: auto; aspect-ratio: 16 / 9; border-radius: 10px; background: #000; margin-top: 6px; }
+.promo-card video.promo-tall { max-width: 520px; aspect-ratio: 1280 / 1120; }
 @media (max-width: 560px) { .next-card { grid-template-columns: 1fr; } .next-body { border-left: 0; padding-left: 0; border-top: 3px solid var(--sun); padding-top: 8px; } }
 
 /* セクション共通 */
@@ -558,6 +559,20 @@ td.day { font-weight: 900; white-space: nowrap; }
           <li><span class="face"><img src="images/coach-shimura.jpg" alt="志村 駿介 コーチ（吉井JP）" loading="lazy" width="400" height="400"></span>志村 駿介</li>
         </ul>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 期間限定のお知らせ：県大会出場（2027-01-18 まで。data-until の日付を過ぎると自動で非表示） ===== -->
+<section class="promo" data-until="2027-01-18" aria-label="県大会出場のお知らせ">
+  <div class="wrap">
+    <div class="promo-card">
+      <span class="promo-label">祝・県大会出場</span>
+      <h2>U-11 県大会出場！</h2>
+      <p>第35回 群馬県U-11サッカー新人大会（モスバーガー杯争奪）への出場が決まりました。みんなで応援しよう！</p>
+      <video class="promo-tall" autoplay muted loop playsinline preload="metadata" poster="images/kentaikai-poster.jpg" width="1280" height="1120" aria-label="県大会出場 おめでとう動画">
+        <source src="videos/kentaikai.mp4" type="video/mp4">
+      </video>
     </div>
   </div>
 </section>
